@@ -1,0 +1,8 @@
+{
+	"compilerOptions": {
+		"module": "ESNext",
+		"isolatedModules": true,
+		"esModuleInterop": true,
+		"target": "ES6"
+	}
+}

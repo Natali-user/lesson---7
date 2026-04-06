@@ -1,0 +1,31 @@
+body{
+	padding: 10px 20px;
+}
+
+h1{
+	font-size: 35px;
+	color:rgb(35, 55, 65);
+}
+h3{
+	font-size: 25px;
+	margin: 0 0 15px 0;
+	color:rgb(38, 57, 67);
+}
+
+a{
+	display: block;
+	color: inherit;
+	font-size: 20px;
+	margin: 15px 0;
+	text-decoration: none;
+}
+a:visited{
+	color: rgb(25, 72, 91);
+}
+a:hover{
+	color: rgb(49, 167, 118);
+}
+
+ul{
+	padding: 0 0 0 5px;
+}
